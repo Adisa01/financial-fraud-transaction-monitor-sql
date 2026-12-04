@@ -17,5 +17,11 @@ Financial institutions need automated rules to catch suspicious account activity
 
 ## Fraud Detection Rules
 - **High Risk: Unknown Location** — Transaction originates from an unrecognized or masked location.
+
+- ## Key Fraud Findings
+- **High-Risk Dollar Concentration:** Only **4 of 12 transactions (33.3%)** were flagged for review, yet they accounted for **$9,970.00 (87.8%)** of total transaction volume ($11,360.00).
+- **Primary Exposure Drivers:** Single-event anomalies (Unusual Amount Spike at $4,800.00 and Unknown Location at $3,200.00) drove 80.2% of flagged dollar exposure, while Rapid Velocity caught structured back-to-back transfers ($1,970.00 across 6 minutes).
+
+![Fraud Risk Pivot Table and Chart](fraud_dashboard.png)
 - **High Risk: Unusual Amount Spike** — Transaction exceeds 3x the account's personal average spend.
 - **High Risk: Rapid Velocity** — Consecutive transactions on the same account occur within 10 minutes of each other.
